@@ -402,3 +402,21 @@ details p{color:var(--muted);padding:0 0 20px;max-width:40em}
 .audio-transcript .timeline .act p{color:#11643A}
 .audio-note{font-size:13px;color:var(--faint);padding:8px 0 4px}
 @media (max-width:600px){.audio-card{padding:18px;margin-top:28px}.audio-copy h3{font-size:19px}.audio-chip{white-space:normal}}
+
+/* Offer ladder (staging 2026-12-25) */
+.ladder{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ladder li{padding:20px 20px 18px;display:flex;flex-direction:column;gap:6px}
+.ladder .num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;margin-bottom:6px}
+.ladder b{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.ladder p{color:var(--muted);font-size:14px;margin:0}
+.ladder .ladder-price{margin-top:auto;padding-top:10px;font-size:24px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.ladder .ladder-price small{font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+@media (max-width:900px){.ladder{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ladder{grid-template-columns:1fr}}
+/* Staging 2026-12-25: the longer peak-figure pill wraps to two lines on phones; give it room so it does not cover the inbox panel header */
+@media (max-width:600px){.hero-stage{padding-top:88px}}
+/* Staging polish 2026-12-25: breathing room between the peak-figure pill and the "4 waiting" badge (desktop + tablet) */
+@media (min-width:921px){.pill-stat{top:18px}}
+@media (min-width:601px) and (max-width:920px){.hero-stage{padding-top:56px}}
+/* Staging polish 2026-12-25: on phones, sit the Maya "Call logged" bubble fully below the inbox card so "Approve & send" and "Edit" are uncovered */
+@media (max-width:600px){.hero-stage{padding-bottom:200px}.float-call{bottom:16px}}

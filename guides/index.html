@@ -18,8 +18,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/favicon-180x180.png">
-<meta name="theme-color" content="#F4F4F1">
-<link rel="preload" href="/fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#111113">
+<link rel="preload" href="/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Google Consent Mode v2: denied until the visitor accepts (kept from the current site) -->
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -30,53 +31,8 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0T3JKN5LSL"></script>
 <script>gtag('js',new Date());gtag('config','G-0T3JKN5LSL');</script>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/styles.css">
-<style>
-.guide-section{padding-top:clamp(28px,4vw,56px)}
-.guide{max-width:820px;margin:0 auto;padding:clamp(22px,5vw,56px)}
-.guide h1{font-size:clamp(32px,4.4vw,52px);line-height:1.05;letter-spacing:-.035em;max-width:20ch}
-.guide h2{font-size:clamp(24px,2.6vw,30px);max-width:none;margin:44px 0 12px;line-height:1.15}
-.guide h3{font-size:19px;margin:28px 0 8px}
-.guide p,.guide li{color:var(--ink-2);font-size:16.5px;line-height:1.65}
-.guide p+p{margin-top:14px}
-.guide ul,.guide ol{padding-left:22px;margin:12px 0}
-.guide li{margin:7px 0}
-.guide a:not(.btn){color:var(--accent-d);text-underline-offset:3px}
-.guide .sub{max-width:none}
-.g-disclose{font-size:14px;color:var(--muted);background:var(--soft);border:1px solid var(--line-2);border-radius:12px;padding:10px 14px;margin:0 0 22px}
-.g-meta{font-size:14px;color:var(--muted);margin-top:14px}
-.g-box{background:var(--soft);border:1px solid var(--line-2);border-radius:16px;padding:18px 20px;margin:22px 0}
-.g-box p{margin:0}
-.g-box h3{margin-top:0}
-.g-vendor{border-top:1px solid var(--line);padding-top:6px;margin-top:30px}
-.g-vendor h3 a{color:var(--ink)!important;text-decoration:none}
-.g-facts{list-style:none;padding:0!important}
-.g-facts li{padding-left:18px;position:relative}
-.g-facts li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
-.g-table{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;border:1px solid var(--line);border-radius:14px}
-.g-table table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
-.g-table th,.g-table td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--line-2)}
-.g-table th{background:var(--soft);font-weight:600;color:var(--ink)}
-.g-table tr:last-child td{border-bottom:0}
-.g-cta{margin:40px 0 0;padding:clamp(20px,3vw,28px);background:var(--ink);color:#fff;border-radius:18px}
-.g-cta h2{color:#fff;margin:0 0 8px!important}
-.g-cta p{color:#D6D6DA!important}
-.g-cta .cta-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.g-cta .btn-light{box-shadow:none}
-.g-hint{display:none;font-size:13px!important;color:var(--muted)!important;margin:12px 0 -8px}
-.g-faq{padding:4px 22px;margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:16px}
-.g-faq summary{font-size:16.5px}
-.g-faq details p{max-width:none}
-.g-toc{font-size:15px}
-.g-toc ol{margin:6px 0 0}
-.g-hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
-.g-hub a{display:block;text-decoration:none;color:inherit;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:border-color .15s}
-.g-hub a:hover{border-color:var(--accent)}
-.g-hub h2{font-size:20px!important;margin:0 0 6px!important;color:var(--ink)}
-.g-hub p{font-size:15px!important;color:var(--muted)!important}
-@media (max-width:700px){.g-hub{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:600px){.g-hint{display:block}.guide{padding:22px 18px}.guide p,.guide li{font-size:16px}.g-cta .cta-btns .btn{width:100%}}
-</style>
+<link rel="stylesheet" href="/redesign.css">
+<link rel="stylesheet" href="/subpages.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -125,27 +81,24 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-row">
-    <a class="logo" href="/" aria-label="Flowstead home">
-      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#111"/><path d="M8 18.5V7.5h9M8 13h6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="18.5" cy="18" r="2" fill="#0B7A55"/></svg>
-      Flowstead
-    </a>
-    <nav aria-label="Main">
-      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <ul id="nav-links">
-        <li><a href="/#build">What I build</a></li>
-        <li><a href="/#maya">Maya demo</a></li>
-        <li><a href="/#results">Results</a></li>
-        <li><a href="/#pricing">Pricing</a></li>
-        <li><a href="/#about">About</a></li>
-        <li class="nav-cta-li"><a class="btn btn-dark btn-sm" href="/#audit">Book a free audit</a></li>
-      </ul>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="mark" href="/" aria-label="Flowstead home"><i aria-hidden="true"></i>flowstead</a>
+    <button class="top__menu" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+    <nav class="top__nav" id="top-nav" aria-label="Main">
+      <a href="/#demo">Demo</a>
+      <a href="/#what">What it does</a>
+      <a href="/#who">Who it's for</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#case">Case study</a>
+      <a href="/guides/" aria-current="page">Holiday-let guides</a>
     </nav>
+    <a class="top__tel" href="tel:+447782243875" aria-label="Call the Maya demo line on 07782 243875">Demo line 07782 243875</a>
+    <a class="btn" href="/#audit">Book a 15-min mini-audit <span aria-hidden="true">→</span></a>
   </div>
 </header>
 
-<main id="main">
+<main id="main" class="sp-main">
 <section class="section guide-section">
   <div class="wrap">
   <article class="card guide">
@@ -164,8 +117,8 @@
 <h2>Free tools</h2>
 <ul>
 <li><a href="/time-leak-calculator.html">Holiday-let time leak calculator</a>: estimate the hours spent on guest messages and calls.</li>
-<li><a href="/checklist.pdf" download>10-point checklist (PDF)</a>: the holiday-let tasks worth automating first.</li>
-<li><a href="https://calendly.com/thegingerbtc/free-audit">Free 15-minute automation audit</a> with Ian.</li>
+<li><a href="/checklist.pdf" download>Holiday-Let Automation Checklist (PDF, 30 checks)</a>: the holiday-let tasks worth automating first.</li>
+<li><a href="https://calendly.com/thegingerbtc/free-audit">Free 15-minute mini-audit</a> with Ian.</li>
 </ul>
 
 
@@ -174,9 +127,9 @@
   <h2>Want a second pair of eyes on your set-up?</h2>
   <p>Not sure where to start? A free 15-minute call is enough to spot the two or three jobs worth automating first.</p>
   <div class="cta-btns">
-    <a class="btn btn-accent" href="https://calendly.com/thegingerbtc/free-audit">Book a free 15-minute audit</a>
-    <a class="btn btn-light" href="/time-leak-calculator.html">Try the time leak calculator</a>
-    <a class="btn btn-light" href="/checklist.pdf" download>Get the free checklist (PDF)</a>
+    <a class="btn btn--lg" href="https://calendly.com/thegingerbtc/free-audit">Book a free 15-min mini-audit</a>
+    <a class="btn btn--line btn--lg" href="/time-leak-calculator.html">Try the time leak calculator</a>
+    <a class="btn btn--line btn--lg" href="/checklist.pdf" download>Get the free checklist (PDF)</a>
   </div>
 </div>
 
@@ -186,22 +139,35 @@
 </section>
 </main>
 
-<footer class="footer">
-  <div class="wrap footer-row">
-    <div><a class="logo" href="/">Flowstead</a><p>AI receptionists and automations for holiday-let &amp; property managers.</p></div>
-    <ul><li><a href="/#build">What I build</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#maya">Maya demo</a></li><li><a href="/time-leak-calculator.html">Time leak calculator</a></li><li><a href="/guides/" aria-current="page">Guides</a></li><li><a href="mailto:hello@flowstead.co.uk">hello@flowstead.co.uk</a></li><li><a href="/privacy.html">Privacy</a></li></ul>
-    <p class="copy">© 2026 Flowstead · Ian McDermott · United Kingdom</p>
+<footer class="foot">
+  <div class="wrap grid foot__in">
+    <div class="foot__brand">
+      <a class="mark" href="/"><i aria-hidden="true"></i>flowstead</a>
+      <p>AI phone receptionist and inbox automation, built around your business. Run by Ian McDermott in the United Kingdom.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#demo">Maya demo</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#audit">Free 15-min mini-audit</a>
+      <a href="/time-leak-calculator.html">Time leak calculator</a>
+      <a href="/checklist.pdf" download>Checklist (PDF)</a>
+      <a href="/guides/" aria-current="page">Holiday-let guides</a>
+      <a href="mailto:hello@flowstead.co.uk">hello@flowstead.co.uk</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+    <p class="foot__fine"><span>© 2026 Flowstead · Ian McDermott · United Kingdom</span><span>Demo line 07782 243875</span></p>
   </div>
 </footer>
 
 <div id="fs-consent" class="consent" hidden>
   <p>Flowstead uses cookies to measure traffic. Accept to help improve the site, or decline. It works either way.</p>
-  <div><button type="button" id="fs-decline" class="btn btn-ghost btn-sm">Decline</button><button type="button" id="fs-accept" class="btn btn-dark btn-sm">Accept</button></div>
+  <div><button type="button" id="fs-decline" class="btn btn--line">Decline</button><button type="button" id="fs-accept" class="btn">Accept</button></div>
 </div>
 
 <script>
 (function(){
-  var t=document.querySelector('.nav-toggle'), nav=document.getElementById('nav-links');
+  var t=document.querySelector('.top__menu'), nav=document.getElementById('top-nav');
   if(t&&nav){
     t.addEventListener('click',function(){var o=nav.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false')});
     nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');t.setAttribute('aria-expanded','false')}});

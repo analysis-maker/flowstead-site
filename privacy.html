@@ -10,25 +10,34 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="favicon-180x180.png">
-<meta name="theme-color" content="#F4F4F1">
-<link rel="preload" href="fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#111113">
+<link rel="preload" href="/fonts/SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="/redesign.css">
+<link rel="stylesheet" href="/subpages.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-row">
-    <a class="logo" href="/" aria-label="Flowstead home">
-      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#111"/><path d="M8 18.5V7.5h9M8 13h6.5" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="18.5" cy="18" r="2" fill="#0B7A55"/></svg>
-      Flowstead
-    </a>
-    <a class="btn btn-dark btn-sm" href="/#audit">Book a free audit</a>
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="mark" href="/" aria-label="Flowstead home"><i aria-hidden="true"></i>flowstead</a>
+    <button class="top__menu" type="button" aria-expanded="false" aria-controls="top-nav">Menu</button>
+    <nav class="top__nav" id="top-nav" aria-label="Main">
+      <a href="/#demo">Demo</a>
+      <a href="/#what">What it does</a>
+      <a href="/#who">Who it's for</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#case">Case study</a>
+      <a href="/guides/">Holiday-let guides</a>
+    </nav>
+    <a class="top__tel" href="tel:+447782243875" aria-label="Call the Maya demo line on 07782 243875">Demo line 07782 243875</a>
+    <a class="btn" href="/#audit">Book a 15-min mini-audit <span aria-hidden="true">→</span></a>
   </div>
 </header>
 
-<main id="main">
+<main id="main" class="sp-main">
 <section class="section legal-section">
   <div class="wrap">
     <article class="card legal">
@@ -83,12 +92,34 @@
 </section>
 </main>
 
-<footer class="footer">
-  <div class="wrap footer-row">
-    <div><a class="logo" href="/">Flowstead</a><p>AI receptionists and automations for holiday-let &amp; property managers.</p></div>
-    <ul><li><a href="/#build">What I build</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#maya">Maya demo</a></li><li><a href="mailto:hello@flowstead.co.uk">hello@flowstead.co.uk</a></li><li><a href="privacy.html" aria-current="page">Privacy</a></li></ul>
-    <p class="copy">© 2026 Flowstead · Ian McDermott · United Kingdom</p>
+<footer class="foot">
+  <div class="wrap grid foot__in">
+    <div class="foot__brand">
+      <a class="mark" href="/"><i aria-hidden="true"></i>flowstead</a>
+      <p>AI phone receptionist and inbox automation, built around your business. Run by Ian McDermott in the United Kingdom.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/#demo">Maya demo</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#audit">Free 15-min mini-audit</a>
+      <a href="/time-leak-calculator.html">Time leak calculator</a>
+      <a href="/checklist.pdf" download>Checklist (PDF)</a>
+      <a href="/guides/">Holiday-let guides</a>
+      <a href="mailto:hello@flowstead.co.uk">hello@flowstead.co.uk</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html" aria-current="page">Privacy</a>
+    </nav>
+    <p class="foot__fine"><span>© 2026 Flowstead · Ian McDermott · United Kingdom</span><span>Demo line 07782 243875</span></p>
   </div>
 </footer>
+<script>
+(function(){
+  var t=document.querySelector('.top__menu'),n=document.getElementById('top-nav');
+  if(t&&n){
+    t.addEventListener('click',function(){var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false')});
+    n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');t.setAttribute('aria-expanded','false')}});
+  }
+})();
+</script>
 </body>
 </html>
