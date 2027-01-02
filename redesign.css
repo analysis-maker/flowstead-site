@@ -401,3 +401,7 @@ input[type=range]:focus-visible::-webkit-slider-thumb { background: var(--accent
   .top__nav a { padding: 10px 0; font-size: 13px; }
   .top__nav a[aria-current] { box-shadow: inset 0 -2px 0 var(--ink); }
 }
+
+/* Header: one-row bar. The row fills the bar so the menu sits in the middle of it. */
+.top__in { min-height: 53px; }
+@media (min-width: 1101px) { .top__in { min-height: 76px; } }
